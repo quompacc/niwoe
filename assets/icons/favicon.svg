@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <!-- NIWOE mark "OE", the 16 px drawing of niwoe-shell/assets/brand
+       (niwoe_symbol_klein_*.svg). Brand colours for a light tab bar,
+       the dark ones when the browser is dark. -->
+  <style>
+    .r { stroke: #2E9FDC } .g { fill: #2FC274 } .t { fill: #12304F }
+    @media (prefers-color-scheme: dark) {
+      .r { stroke: #4FC3F7 } .g { fill: #3DDC84 } .t { fill: #E6F6FF }
+    }
+  </style>
+  <circle class="r" cx="5" cy="8" r="4" fill="none" stroke-width="2"/>
+  <rect class="g" x="10" y="3" width="6" height="2" rx=".6"/>
+  <rect class="t" x="11" y="7" width="5" height="2" rx=".6"/>
+  <rect class="t" x="10" y="11" width="6" height="2" rx=".6"/>
+</svg>
