@@ -5,7 +5,7 @@ Alle Bildschirmfotos stammen aus der Test-VM (1920 × 1080, verkleinert auf
 `<name>-800` und `<name>-1600` in AVIF, WebP und JPEG; erzeugt mit
 `tools/images.sh` aus den JPEG-Vorlagen (1600 × 900).
 
-**Stand 21.12.2026: alle neun Bilder sind neu und sauber.** Aufgenommen mit
+**Stand 21.12.2026: die ersten neun Bilder sind neu und sauber.** Aufgenommen mit
 einem vorübergehenden Benutzer `demo` (leerer Home-Ordner, nur die
 Standardordner; Prompt `~ $` ohne Rechnernamen), mit der neuen Marke und den
 neuen Hintergrundbildern. Der Hub ist in allen Bildern beim Suchen zu sehen,
@@ -27,6 +27,12 @@ Fassungen mit privaten Angaben sind nicht darin.
 | `bildschirmfoto-dunkel` | Bildschirmfoto-Werkzeug: Bereich über dem Kompass, Glasleiste, kitty daneben | Funktion „Bildschirmfoto“ | ja |
 | `terminal-dunkel` | zwei kitty-Fenster aus Glas (`ls` …, `cat /etc/os-release`) | Funktion „Terminal“ | ja |
 | `sperre-hell` | Sperrbildschirm hell, Benutzer `demo` | Funktion „Sperre“ | ja |
+| `store-dunkel` | Store „Entdecken“, dunkel | Funktion „Store“ | ja |
+| `dateidialog-dunkel` | Dateidialog aus dem Bildbetrachter, Suche „leit“, Vorschau eines eigenen Bildes | Funktion „Dateidialog“ | ja |
+| `snapshots-dunkel` | Einstellungen → Wiederherstellung mit drei Snapshots | Funktion „Wiederherstellung“ | ja |
+
+Die letzten drei stammen vom 22.12.2026 aus den 4K-Aufnahmen für den
+Vorstellungsfilm (Wegwerf-VM, Benutzer „Mara Beispiel“, erfundene Dateien).
 
 Weitere Bilder ohne private Angaben:
 

@@ -5,9 +5,7 @@ auf Deutsch (`index.html`) und Englisch (`en/index.html`). Reines HTML und
 CSS mit einer kleinen Skriptdatei; kein Framework, kein Bauschritt beim
 Ausliefern, keine fremden Server zur Laufzeit, keine Tracker, keine Cookies.
 
-**Noch nicht veröffentlicht.** Die Seiten tragen `noindex`. Die Bilder
-sind neu und ohne private Angaben, ihre alten Fassungen stecken aber noch in
-der Git-Geschichte (siehe `BILDER.md` und die Checkliste unten).
+Veröffentlicht unter <https://quompacc.github.io/niwoe/>.
 
 ## Aufbau
 
