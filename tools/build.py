@@ -68,7 +68,7 @@ DE = dict(
     out="index.html", prefix="", other_href="en/", other_lang="en",
     title="NIWOE – ein ruhiger Desktop für Linux",
     description=("NIWOE ist eine eigene Desktop-Oberfläche in Rust auf dem Compositor niri, "
-                 "gebaut auf Void Linux. In Entwicklung, noch kein Download."),
+                 "gebaut auf Void Linux. Für Umsteiger von Windows und Mac. In Entwicklung, noch kein Download."),
     og_alt="Die Wortmarke NIWOE mit schmalem Laufbalken auf dunkelblauem Grund",
     skip="Zum Inhalt springen", main_id="inhalt",
     home_label="NIWOE, zum Seitenanfang",
@@ -87,6 +87,17 @@ DE = dict(
     hero=("hub-dunkel",
           "NIWOE im dunklen Modus: die Suche im Hub mit Treffern aus Programmen und Store über dem Hintergrundbild"),
     hero_cap="Die Suche im Hub, dunkler Modus. Alle Bilder stammen aus der Test-VM.",
+    who_id="fuer-wen", who_eyebrow="Für wen", who_h="Für alle, die von Windows oder Mac kommen",
+    who_lead=("NIWOE richtet sich mit voller Absicht an Umsteiger. Es vereint zwei Welten in einer Oberfläche: "
+              "den gewohnten Desktop und Fenster, die sich selbst ordnen."),
+    who_points=[
+        ("karte", "Vertrauter Desktop",
+         "Taskleiste, Startmenü, Suche, angeheftete Programme und Einstellungen mit der Maus. So findet man sich schnell zurecht."),
+        ("schichten", "Ordnung wie beim Tiling",
+         "Neue Fenster legen sich nebeneinander, keines verdeckt das andere. Tastenkürzel helfen, sind aber keine Pflicht."),
+        ("check", "Beides zugleich",
+         "Lieber frei liegende Fenster? Ein Klick in den Einstellungen genügt. Eine Konfigurationsdatei muss niemand anfassen."),
+    ],
     seq_eyebrow="Aus einem Guss", seq_h="Vom Einschalten bis zur Arbeitsfläche",
     seq_lead=("Start, Anmeldung und Arbeitsfläche teilen Grundfarbe, Schrift und Glas. "
               "Beim Übergang vom Startbild zur Anmeldung steht die Wortmarke erst an derselben Stelle und wandert dann nach oben."),
@@ -242,7 +253,7 @@ EN = dict(
     out="en/index.html", prefix="../", other_href="../", other_lang="de",
     title="NIWOE – a calm Linux desktop",
     description=("NIWOE is its own desktop shell, written in Rust on the niri compositor and Void Linux. "
-                 "In development, no download yet."),
+                 "Made for people coming from Windows and Mac. In development, no download yet."),
     og_alt="The NIWOE wordmark with a slim progress bar on dark blue",
     skip="Skip to content", main_id="content",
     home_label="NIWOE, back to top",
@@ -260,6 +271,17 @@ EN = dict(
     note="A download will follow once NIWOE has held up in daily use for a few months.",
     hero=("hub-hell", "NIWOE in light mode: searching in the Hub, with results from apps and the store, next to a glass terminal"),
     hero_cap="Searching in the Hub, light mode. All pictures are taken in the test VM.",
+    who_id="who-its-for", who_eyebrow="Who it is for", who_h="For everyone coming from Windows or Mac",
+    who_lead=("NIWOE is deliberately made for people who switch. It brings two worlds together in one shell: "
+              "the desktop you know and windows that arrange themselves."),
+    who_points=[
+        ("karte", "A familiar desktop",
+         "Taskbar, start menu, search, pinned apps and settings you can click. So you find your way around quickly."),
+        ("schichten", "Order, as in tiling",
+         "New windows line up side by side and none covers another. Keyboard shortcuts help, but you never need them."),
+        ("check", "Both at once",
+         "Prefer windows that lie freely? One click in the settings is enough. Nobody has to touch a configuration file."),
+    ],
     seq_eyebrow="One piece", seq_h="From power-on to your desktop",
     seq_lead=("Boot, sign-in and desktop share one base colour, one typeface and the same glass. "
               "When the boot screen hands over to sign-in, the wordmark first stays exactly where it is, then moves up."),
@@ -523,6 +545,16 @@ def hero(t):
             f'</div></section>')
 
 
+def who(t):
+    tiles = "".join(
+        f'<div class="tile reveal" style="--delay: {0.06 * i:.2f}s"><span class="tile__icon">{icon(ic, 20)}</span>'
+        f'<h3>{e(h)}</h3><p>{e(x)}</p></div>'
+        for i, (ic, h, x) in enumerate(t["who_points"]))
+    return (f'<section id="{t["who_id"]}" class="section" aria-labelledby="{t["who_id"]}-h"><div class="wrap">'
+            f'{section_head(t["who_eyebrow"], t["who_h"], t["who_lead"], t["who_id"])}'
+            f'<div class="tiles tiles--three">{tiles}</div></div></section>')
+
+
 def sequence(t):
     p = t["prefix"]
     hid = t["ids"]["seq"]
@@ -637,7 +669,7 @@ def page(t):
             f'<a class="skip-link" href="#{t["main_id"]}">{e(t["skip"])}</a>\n'
             f'{header(t)}\n'
             f'<main id="{t["main_id"]}" tabindex="-1">\n'
-            f'{hero(t)}\n{sequence(t)}\n{features(t)}\n{modes(t)}\n{tech(t)}\n{void(t)}\n{roadmap(t)}\n'
+            f'{hero(t)}\n{who(t)}\n{sequence(t)}\n{features(t)}\n{modes(t)}\n{tech(t)}\n{void(t)}\n{roadmap(t)}\n'
             f'</main>\n{footer(t)}\n</body>\n</html>\n')
 
 
