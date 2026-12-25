@@ -20,8 +20,8 @@ Fassungen mit privaten Angaben sind nicht darin.
 |---|---|---|---|
 | `boot` | Startbild: neue Wortmarke mit Laufbalken auf dunklem Grund | Bildfolge Schritt 1 (beide Sprachen) | ja |
 | `login-dunkel` | Anmeldung dunkel: Wortmarke oben, Uhr, Glaskarte mit Benutzer `demo` | Bildfolge Schritt 2 | ja |
-| `hub-dunkel-terminal` | Arbeitsfläche dunkel: kitty (`ls`, `niri --version`, `uname -sr`) und Hub mit der Suche „an“ | Bildfolge Schritt 3; Abschnitt Hell/Dunkel | ja |
-| `hub-dunkel` | Hub dunkel mit der Suche „an“ (Programme, Einstellungen, Tastenkürzel) | DE: Bild oben; EN: Funktion „Hub“ | ja |
+| `hub-dunkel-terminal` | Arbeitsfläche dunkel: kitty (`ls`, `niri --version`, `uname -sr`) und Hub mit der Suche „dat“ | Bildfolge Schritt 3; Abschnitt Hell/Dunkel | ja |
+| `hub-dunkel` | Hub dunkel mit der Suche „dat“ (Programme, Store) | DE: Bild oben; EN: Funktion „Hub“ | ja |
 | `hub-hell` | dieselbe Szene wie `hub-dunkel-terminal`, hell | EN: Bild oben; DE: Funktion „Hub“; Abschnitt Hell/Dunkel | ja |
 | `einstellungen-hell` | Einstellungen hell, Seite „Anzeige“ | Funktion „Einstellungen“ | ja |
 | `bildschirmfoto-dunkel` | Bildschirmfoto-Werkzeug: Bereich über dem Kompass, Glasleiste, kitty daneben | Funktion „Bildschirmfoto“ | ja |
@@ -30,8 +30,16 @@ Fassungen mit privaten Angaben sind nicht darin.
 | `store-dunkel` | Store „Entdecken“, dunkel | Funktion „Store“ | ja |
 | `dateidialog-dunkel` | Dateidialog aus dem Bildbetrachter, Suche „leit“, Vorschau eines eigenen Bildes | Funktion „Dateidialog“ | ja |
 | `snapshots-dunkel` | Einstellungen → Wiederherstellung mit drei Snapshots | Funktion „Wiederherstellung“ | ja |
+| `dateien-dunkel` | Dateimanager mit Bildern und Rechtsklickmenü, Aufbau „Kompakt“ | Funktion „Dateimanager“ | ja |
+| `musik-dunkel` | Musiksammlung mit Album und Warteliste, eigene Musik | Funktion „Musik“ | ja |
+| `film-dunkel` | Medienspieler über dem Dateimanager, eigener Film | Funktion „Filme und Bilder“ | ja |
+| `kompakt-dunkel` | zwei Fenster in „Kompakt“ mit Taskleiste | Funktion „Aufbau und Arbeitsflächen“ | ja |
 
-Die letzten drei stammen vom 22.12.2026 aus den 4K-Aufnahmen für den
+Die drei Hub-Bilder sind vom 25.12.2026 (Version 0.21.0, Benutzer „Mara Beispiel“, 1920 × 1080).
+
+Die letzten vier sind Standbilder der Filmaufnahmen vom 25.12.2026 (4K, Benutzer
+„Mara Beispiel“, erfundene Dateien). `store-dunkel`, `dateidialog-dunkel` und
+`snapshots-dunkel` stammen vom 22.12.2026 aus den 4K-Aufnahmen für den
 Vorstellungsfilm (Wegwerf-VM, Benutzer „Mara Beispiel“, erfundene Dateien).
 
 Weitere Bilder ohne private Angaben:
