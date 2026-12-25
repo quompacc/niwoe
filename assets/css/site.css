@@ -466,6 +466,47 @@ main:focus { outline: none; }
 	color: var(--dim);
 }
 
+/* Two layouts in one frame. The second picture lies on top and only its
+ * opacity changes, so the wallpaper stays still. */
+.slides { position: relative; }
+.slides picture { display: block; }
+.slides .shot { display: block; }
+.slides picture + picture {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+	transition: opacity .9s ease-in-out;
+}
+.slides.is-second picture + picture { opacity: 1; }
+.slide-bar {
+	display: flex;
+	width: fit-content;
+	margin: 22px auto 0;
+	padding: 4px;
+	gap: 2px;
+	border-radius: 24px;
+	background: var(--fill);
+}
+.slide-bar[hidden] { display: none; }
+.slide-bar button {
+	min-width: 40px;
+	height: 40px;
+	padding: 0 18px;
+	border-radius: 20px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 14px;
+	font-weight: 500;
+	color: var(--dim);
+	transition: background .3s, color .3s;
+}
+.slide-bar button:hover { color: var(--text); }
+.slide-bar .slide-choice[aria-pressed="true"] { background: color-mix(in srgb, var(--accent) 24%, transparent); color: var(--text); }
+.slide-bar .slide-stop { padding: 0; }
+.slide-stop .icon-go, .slide-stop.is-still .icon-pause { display: none; }
+.slide-stop.is-still .icon-go { display: block; }
+
 /* ---- Sequence: boot, sign-in, desktop --------------------------------- */
 
 .steps {
@@ -792,7 +833,7 @@ main:focus { outline: none; }
 }
 
 @media print {
-	.islands, .skip-link, .run-bar { display: none; }
+	.islands, .skip-link, .run-bar, .slide-bar { display: none; }
 	.glass-frame, .stats { box-shadow: none; }
 	.js .reveal { opacity: 1; transform: none; }
 }

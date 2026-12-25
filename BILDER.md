@@ -21,8 +21,9 @@ Fassungen mit privaten Angaben sind nicht darin.
 | `boot` | Startbild: neue Wortmarke mit Laufbalken auf dunklem Grund | Bildfolge Schritt 1 (beide Sprachen) | ja |
 | `login-dunkel` | Anmeldung dunkel: Wortmarke oben, Uhr, Glaskarte mit Benutzer `demo` | Bildfolge Schritt 2 | ja |
 | `hub-dunkel-terminal` | Arbeitsfläche dunkel: kitty (`ls`, `niri --version`, `uname -sr`) und Hub mit der Suche „dat“ | Bildfolge Schritt 3; Abschnitt Hell/Dunkel | ja |
-| `hub-dunkel` | Hub dunkel mit der Suche „dat“ (Programme, Store) | DE: Bild oben; EN: Funktion „Hub“ | ja |
-| `hub-hell` | dieselbe Szene wie `hub-dunkel-terminal`, hell | EN: Bild oben; DE: Funktion „Hub“; Abschnitt Hell/Dunkel | ja |
+| `hub-dunkel` | Hub dunkel mit der Suche „dat“ (Programme, Store) | Bild oben (beide Sprachen) | ja |
+| `hub-kompakt-dunkel` | Hub in „Kompakt“ über der Taskleiste, Startansicht ohne Gerätedaten; Standbild aus `hub.mkv` (Vorstellungsfilm) | Bild oben im Wechsel mit `hub-dunkel` | ja |
+| `hub-hell` | dieselbe Szene wie `hub-dunkel-terminal`, hell | Funktion „Hub“; Abschnitt Hell/Dunkel | ja |
 | `einstellungen-hell` | Einstellungen hell, Seite „Anzeige“ | Funktion „Einstellungen“ | ja |
 | `bildschirmfoto-dunkel` | Bildschirmfoto-Werkzeug: Bereich über dem Kompass, Glasleiste, kitty daneben | Funktion „Bildschirmfoto“ | ja |
 | `terminal-dunkel` | zwei kitty-Fenster aus Glas (`ls` …, `cat /etc/os-release`) | Funktion „Terminal“ | ja |

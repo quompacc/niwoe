@@ -19,6 +19,8 @@ STROKE = ('fill="none" stroke="currentColor" stroke-width="1.8" '
           'stroke-linecap="round" stroke-linejoin="round"')
 
 ICONS = {
+    "pause": '<path d="M9 6v12M15 6v12"/>',
+    "weiter": '<path d="M8 5.5v13l10-6.5z"/>',
     "code": '<path d="M8.5 7.5L4 12l4.5 4.5M15.5 7.5L20 12l-4.5 4.5M13.2 5.5l-2.4 13"/>',
     "karte": '<path d="M9 5l-5 2v12l5-2 6 2 5-2V5l-5 2z"/><path d="M9 5v12M15 7v12"/>',
     "sonne": '<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/>',
@@ -86,7 +88,9 @@ DE = dict(
     note="Einen Download gibt es erst, wenn NIWOE einige Monate im täglichen Einsatz bestanden hat.",
     hero=("hub-dunkel",
           "NIWOE im dunklen Modus: die Suche im Hub mit Treffern aus Programmen und Store über dem Hintergrundbild"),
-    hero_cap="Die Suche im Hub, dunkler Modus. Alle Bilder stammen aus der Test-VM.",
+    hero2=("hub-kompakt-dunkel", "NIWOE im Aufbau Kompakt: Taskleiste unten, darüber der Hub mit Programmliste, angehefteten Programmen und zuletzt verwendeten Dateien"),
+    layouts=("Schwebend", "Kompakt"), layouts_label="Aufbau im Bild", slide_stop="Bildwechsel anhalten", slide_go="Bildwechsel fortsetzen",
+    hero_cap="Zwei Aufbauten, ein System: schwebende Leiste oben oder Taskleiste unten. Alle Bilder stammen aus der Test-VM.",
     who_id="fuer-wen", who_eyebrow="Für wen", who_h="Für alle, die von Windows oder Mac kommen",
     who_lead=("NIWOE richtet sich mit voller Absicht an Umsteiger. Es vereint zwei Welten in einer Oberfläche: "
               "den gewohnten Desktop und Fenster, die sich selbst ordnen."),
@@ -269,8 +273,10 @@ EN = dict(
           "From power-on through files, music and films to the lock screen, everything follows one design."),
     btn_code="Source code on GitHub", btn_plan="See the roadmap",
     note="A download will follow once NIWOE has held up in daily use for a few months.",
-    hero=("hub-hell", "NIWOE in light mode: searching in the Hub, with results from apps and the store, next to a glass terminal"),
-    hero_cap="Searching in the Hub, light mode. All pictures are taken in the test VM.",
+    hero=("hub-dunkel", "NIWOE in the Floating layout: islands at the top, searching in the Hub with results from apps and the store"),
+    hero2=("hub-kompakt-dunkel", "NIWOE in the Compact layout: taskbar at the bottom, above it the Hub with the list of apps, pinned apps and recent files"),
+    layouts=("Floating", "Compact"), layouts_label="Layout in the picture", slide_stop="Stop changing pictures", slide_go="Resume changing pictures",
+    hero_cap="Two layouts, one system: a floating bar at the top or a taskbar at the bottom. All pictures are taken in the test VM.",
     who_id="who-its-for", who_eyebrow="Who it is for", who_h="For everyone coming from Windows or Mac",
     who_lead=("NIWOE is deliberately made for people who switch. It brings two worlds together in one shell: "
               "the desktop you know and windows that arrange themselves."),
@@ -296,7 +302,7 @@ EN = dict(
     feat_eyebrow="Features", feat_h="What already works",
     feat_lead="Every feature is checked in the test VM first. Since December 2026 NIWOE has also been in daily use on a real computer.",
     feats=[
-        ("hub-dunkel", "The Hub in dark mode while searching: results from apps and the store", "Hub",
+        ("hub-hell", "The Hub in light mode next to a terminal: results from apps and the store", "Hub",
          "One place for everything",
          "Super and Space open the Hub. Start typing to search apps, open windows, settings, keyboard shortcuts and the store.",
          ["App names in your system language", "Open windows with their workspace",
@@ -529,6 +535,9 @@ def section_head(eyebrow, h, lead, hid):
 def hero(t):
     p = t["prefix"]
     name, alt = t["hero"]
+    sizes = "(min-width: 1200px) 1084px, calc(100vw - 60px)"
+    choice = "".join(f'<button type="button" class="slide-choice" aria-pressed="{"false" if i else "true"}">{e(x)}</button>'
+                     for i, x in enumerate(t["layouts"]))
     return (f'<section class="hero" aria-labelledby="start"><div class="wrap">'
             f'<div class="hero__text">'
             f'<p class="status"><span class="status__dot" aria-hidden="true"></span>{e(t["status"])}</p>'
@@ -540,8 +549,12 @@ def hero(t):
             f'<p class="hero__note">{e(t["note"])}</p></div>'
             f'<figure class="hero__picture"><div class="hero__float"><div class="glass-frame">'
             f'<span class="run-bar" aria-hidden="true"></span>'
-            f'{picture(p, name, alt, "(min-width: 1200px) 1084px, calc(100vw - 60px)", eager=True)}'
-            f'</div></div><figcaption class="hero__caption">{e(t["hero_cap"])}</figcaption></figure>'
+            f'<div class="slides">{picture(p, name, alt, sizes, eager=True)}{picture(p, *t["hero2"], sizes)}</div>'
+            f'</div></div>'
+            f'<div class="slide-bar" role="group" aria-label="{e(t["layouts_label"])}" hidden>{choice}'
+            f'<button type="button" class="slide-stop" data-stop="{e(t["slide_stop"])}" data-go="{e(t["slide_go"])}">'
+            f'{icon("pause", 16, "icon-pause")}{icon("weiter", 16, "icon-go")}</button></div>'
+            f'<figcaption class="hero__caption">{e(t["hero_cap"])}</figcaption></figure>'
             f'</div></section>')
 
 
