@@ -7,6 +7,7 @@ written HTML is committed; GitHub Pages serves it as it is, without a build
 step. Only the standard library is used.
 """
 
+import hashlib
 from html import escape
 from pathlib import Path
 
@@ -456,6 +457,11 @@ def picture(p, name, alt, sizes, cls="shot", eager=False):
             f'</picture>')
 
 
+def stamp(name):
+    """Short content hash, so browsers never mix a new page with old styles."""
+    return hashlib.sha256((ROOT / "assets" / name).read_bytes()).hexdigest()[:10]
+
+
 def head(t):
     p = t["prefix"]
     de_href, en_href = SITE, SITE + "en/"
@@ -476,7 +482,7 @@ def head(t):
 <link rel="icon" href="{p}assets/icons/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="{p}assets/icons/apple-touch-icon.png">
 <link rel="preload" href="{p}assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{p}assets/css/site.css">
+<link rel="stylesheet" href="{p}assets/css/site.css?v={stamp("css/site.css")}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NIWOE">
 <meta property="og:title" content="{e(t["title"])}">
@@ -499,7 +505,7 @@ def head(t):
 	}} catch (e) {{}}
 }})(document.documentElement);
 </script>
-<script src="{p}assets/js/site.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+<script src="{p}assets/js/site.js?v={stamp("js/site.js")}" defer onerror="document.documentElement.classList.remove('js')"></script>
 </head>"""
 
 
