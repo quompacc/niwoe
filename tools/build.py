@@ -99,7 +99,7 @@ DE = dict(
          "Im Aufbau „Schwebend“ drei Inseln als Leiste, darunter die Fenster. „Kompakt“ zeigt stattdessen eine schmale Taskleiste."),
     ],
     feat_eyebrow="Funktionen", feat_h="Was es schon gibt",
-    feat_lead="Gebaut und in der Test-VM geprüft. Auf echter Hardware ist NIWOE installiert, dort läuft jetzt der Alltagstest.",
+    feat_lead="Jede Funktion wird zuerst in der Test-VM geprüft. Seit Dezember 2026 läuft NIWOE auch täglich auf einem echten Rechner.",
     feats=[
         ("hub-hell", "Der Hub im hellen Modus neben einem Terminal: Suchtreffer aus Programmen und Store", "Hub",
          "Eine Zentrale für alles",
@@ -223,8 +223,8 @@ DE = dict(
             "Grafischer Installer für das ganze System",
         ]),
         ("doing", "halb", "In Arbeit", [
-            ("Test auf echter Hardware",
-             "NIWOE ist mit dem eigenen Installer auf einem echten Rechner installiert. Grafik, Ton, Netz und Bluetooth prüft jetzt der Alltag"),
+            ("Alltag auf echter Hardware",
+             "Läuft seit Dezember 2026 täglich auf einem echten Rechner, installiert mit dem eigenen Installer. Was dabei auffällt, wird laufend behoben"),
             ("Geräte im Dateimanager", "iPhone, Android und Kameras sind eingebaut, aber noch nicht mit echten Geräten geprüft"),
         ]),
         ("planned", "kreis", "Geplant", [
@@ -272,7 +272,7 @@ EN = dict(
          "In the “Floating” layout the bar is three islands above your windows. “Compact” shows a slim taskbar instead."),
     ],
     feat_eyebrow="Features", feat_h="What already works",
-    feat_lead="Built and checked in the test VM. NIWOE is installed on real hardware, where daily use is now the test.",
+    feat_lead="Every feature is checked in the test VM first. Since December 2026 NIWOE has also been in daily use on a real computer.",
     feats=[
         ("hub-dunkel", "The Hub in dark mode while searching: results from apps and the store", "Hub",
          "One place for everything",
@@ -392,8 +392,8 @@ EN = dict(
             "Graphical installer for the whole system",
         ]),
         ("doing", "halb", "In progress", [
-            ("Testing on real hardware",
-             "NIWOE is installed on a real computer with our own installer. Graphics, sound, network and Bluetooth are now being tested in daily use"),
+            ("Daily use on real hardware",
+             "In daily use on a real computer since December 2026, set up with our own installer. Whatever turns up gets fixed along the way"),
             ("Devices in the file manager", "iPhone, Android and cameras are built in, but not yet tested with real devices"),
         ]),
         ("planned", "kreis", "Planned", [
