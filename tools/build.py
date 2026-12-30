@@ -86,6 +86,10 @@ DE = dict(
     h1="Noch ein Linux? Ja. Aus einem Guss.",
     lead=("Desktop, Kompositor und die wichtigsten Programme gehören bei NIWOE zusammen: gleiches Aussehen, gleiche Bedienung, "
           "einfach statt überladen. Neu in Rust geschrieben, auf der schlanken Basis von Void Linux."),
+    film="https://youtu.be/6I5tS-Yu6Pg", film_img="vorstellung-de", btn_film="Film ansehen",
+    film_eyebrow="Film", film_h="NIWOE in drei Minuten",
+    film_lead="Vom Einschalten bis zum Feierabend: Desktop, Kompositor, Programme und Installer, wie sie heute laufen.",
+    film_alt="Film auf YouTube ansehen: Noch ein Linux? Ja. Aus einem Guss.", film_note="Öffnet YouTube, 3 Minuten, mit Musik, ohne Sprache.",
     btn_code="Quellcode auf GitHub", btn_plan="Fahrplan ansehen",
     note="Einen Download gibt es erst, wenn NIWOE einige Monate im täglichen Einsatz bestanden hat.",
     hero=("hub-dunkel",
@@ -294,6 +298,10 @@ EN = dict(
     h1="Yet another Linux? Yes. Built as one.",
     lead=("In NIWOE the desktop, the compositor and the programs that matter belong together: one look, one way to use it, "
           "simple instead of cluttered. Newly written in Rust, on the lean base of Void Linux."),
+    film="https://youtu.be/K5g9mDXkZyo", film_img="vorstellung-en", btn_film="Watch the film",
+    film_eyebrow="Film", film_h="NIWOE in three minutes",
+    film_lead="From power-on to the end of the day: desktop, compositor, programs and installer as they run today.",
+    film_alt="Watch the film on YouTube: Yet another Linux? Yes. Built as one.", film_note="Opens YouTube, 3 minutes, music only, no speech. The interface in the film is German.",
     btn_code="Source code on GitHub", btn_plan="See the roadmap",
     note="A download will follow once NIWOE has held up in daily use for a few months.",
     hero=("hub-dunkel", "NIWOE in the Floating layout: islands at the top, search with results from apps and the store"),
@@ -594,7 +602,8 @@ def hero(t):
             f'<h1 id="start">{e(t["h1"]).replace("? ", "?<br>")}</h1>'
             f'<p class="hero__lead">{e(t["lead"])}</p>'
             f'<div class="hero__buttons">'
-            f'<a class="button button--primary" href="{GITHUB}">{icon("code", 18)}{e(t["btn_code"])}</a>'
+            f'<a class="button button--primary" href="{t["film"]}">{icon("weiter", 18)}{e(t["btn_film"])}</a>'
+            f'<a class="button" href="{GITHUB}">{icon("code", 18)}{e(t["btn_code"])}</a>'
             f'<a class="button" href="#{t["ids"]["plan"]}">{icon("karte", 18)}{e(t["btn_plan"])}</a></div>'
             f'<p class="hero__note">{e(t["note"])}</p></div>'
             f'<figure class="hero__picture"><div class="hero__float"><div class="glass-frame">'
@@ -606,6 +615,16 @@ def hero(t):
             f'{icon("pause", 16, "icon-pause")}{icon("weiter", 16, "icon-go")}</button></div>'
             f'<figcaption class="hero__caption">{e(t["hero_cap"])}</figcaption></figure>'
             f'</div></section>')
+
+
+def film(t):
+    """A picture that links to the film: nothing is loaded from YouTube here."""
+    return (f'<section id="film" class="section section--surface" aria-labelledby="film-h"><div class="wrap">'
+            f'{section_head(t["film_eyebrow"], t["film_h"], t["film_lead"], "film")}'
+            f'<a class="film glass-frame reveal" href="{t["film"]}">'
+            f'{picture(t["prefix"], t["film_img"], t["film_alt"], "(min-width: 960px) 880px, calc(100vw - 60px)")}'
+            f'<span class="film__play" aria-hidden="true">{icon("weiter", 34)}</span></a>'
+            f'<p class="film__note">{e(t["film_note"])}</p></div></section>')
 
 
 def who(t):
@@ -733,7 +752,7 @@ def page(t):
             f'<a class="skip-link" href="#{t["main_id"]}">{e(t["skip"])}</a>\n'
             f'{header(t)}\n'
             f'<main id="{t["main_id"]}" tabindex="-1">\n'
-            f'{hero(t)}\n{who(t)}\n{sequence(t)}\n{features(t)}\n{modes(t)}\n{tech(t)}\n{void(t)}\n{roadmap(t)}\n'
+            f'{hero(t)}\n{film(t)}\n{who(t)}\n{sequence(t)}\n{features(t)}\n{modes(t)}\n{tech(t)}\n{void(t)}\n{roadmap(t)}\n'
             f'</main>\n{footer(t)}\n</body>\n</html>\n')
 
 

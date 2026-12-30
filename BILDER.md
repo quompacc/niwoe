@@ -38,10 +38,11 @@ Fassungen mit privaten Angaben sind nicht darin.
 | `passwoerter-dunkel` | Eintrag in der Beispieldatenbank | Funktion „Passwörter“ | ja |
 | `installer-dunkel` | erste Seite des Installers | Funktion „Installer“ | ja |
 | `einstellungen-dunkel` | Einstellungen → Schreibtisch | Funktion „Einstellungen“ | ja |
+| `vorstellung-de`, `vorstellung-en` | Vorschaubilder des Films auf YouTube | Abschnitt „Film“ | ja |
 | `modus-hell` | Dateimanager und Seitenleiste, hell | Abschnitt Hell/Dunkel | ja |
 | `modus-dunkel` | dieselbe Szene, dunkel | Abschnitt Hell/Dunkel | ja |
 
-**Neu am 30.12.2026** (Version 0.30.0): die letzten 15 Bilder der Tabelle, Standbilder der Filmaufnahmen in 4K aus einer
+**Neu am 30.12.2026** (Version 0.30.0): die letzten 15 Bilder der Tabelle (ohne `vorstellung-…`), Standbilder der Filmaufnahmen in 4K aus einer
 Wegwerf-VM, Benutzer „Mara Beispiel“, erfundene Daten. „Freigegeben“ in der Leiste kommt von der Aufnahme.
 Nicht mehr verwendet: `hub-dunkel-terminal`, `hub-hell`, `einstellungen-hell`, `terminal-dunkel`.
 
