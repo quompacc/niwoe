@@ -20,27 +20,36 @@ Fassungen mit privaten Angaben sind nicht darin.
 |---|---|---|---|
 | `boot` | Startbild: neue Wortmarke mit Laufbalken auf dunklem Grund | Bildfolge Schritt 1 (beide Sprachen) | ja |
 | `login-dunkel` | Anmeldung dunkel: Wortmarke oben, Uhr, Glaskarte mit Benutzer `demo` | Bildfolge Schritt 2 | ja |
-| `hub-dunkel-terminal` | Arbeitsfläche dunkel: kitty (`ls`, `niri --version`, `uname -sr`) und Hub mit der Suche „dat“ | Bildfolge Schritt 3; Abschnitt Hell/Dunkel | ja |
 | `hub-dunkel` | Hub dunkel mit der Suche „dat“ (Programme, Store) | Bild oben (beide Sprachen) | ja |
-| `hub-kompakt-dunkel` | Hub in „Kompakt“ über der Taskleiste, Startansicht ohne Gerätedaten; Standbild aus `hub.mkv` (Vorstellungsfilm) | Bild oben im Wechsel mit `hub-dunkel` | ja |
-| `hub-hell` | dieselbe Szene wie `hub-dunkel-terminal`, hell | Funktion „Hub“; Abschnitt Hell/Dunkel | ja |
-| `einstellungen-hell` | Einstellungen hell, Seite „Anzeige“ | Funktion „Einstellungen“ | ja |
 | `bildschirmfoto-dunkel` | Bildschirmfoto-Werkzeug: Bereich über dem Kompass, Glasleiste, kitty daneben | Funktion „Bildschirmfoto“ | ja |
-| `terminal-dunkel` | zwei kitty-Fenster aus Glas (`ls` …, `cat /etc/os-release`) | Funktion „Terminal“ | ja |
 | `sperre-hell` | Sperrbildschirm hell, Benutzer `demo` | Funktion „Sperre“ | ja |
-| `store-dunkel` | Store „Entdecken“, dunkel | Funktion „Store“ | ja |
 | `dateidialog-dunkel` | Dateidialog aus dem Bildbetrachter, Suche „leit“, Vorschau eines eigenen Bildes | Funktion „Dateidialog“ | ja |
-| `snapshots-dunkel` | Einstellungen → Wiederherstellung mit drei Snapshots | Funktion „Wiederherstellung“ | ja |
-| `dateien-dunkel` | Dateimanager mit Bildern und Rechtsklickmenü, Aufbau „Kompakt“ | Funktion „Dateimanager“ | ja |
-| `musik-dunkel` | Musiksammlung mit Album und Warteliste, eigene Musik | Funktion „Musik“ | ja |
 | `film-dunkel` | Medienspieler über dem Dateimanager, eigener Film | Funktion „Filme und Bilder“ | ja |
-| `kompakt-dunkel` | zwei Fenster in „Kompakt“ mit Taskleiste | Funktion „Aufbau und Arbeitsflächen“ | ja |
+| `hub-kompakt-dunkel` | Startmenü in „Kompakt“ mit Programmliste | Bild oben im Wechsel; Bildfolge Schritt 3 | ja |
+| `store-dunkel` | Store „Entdecken“ als eigenes Fenster | Funktion „Store“ | ja |
+| `snapshots-dunkel` | Einstellungen → Snapshots | Funktion „Wiederherstellung“ | ja |
+| `dateien-dunkel` | Dateimanager mit Bildern | Funktion „Dateimanager“ | ja |
+| `musik-dunkel` | Musiksammlung mit Album | Funktion „Musik“ | ja |
+| `kompakt-dunkel` | Dateimanager, Live-Vorschau über der Taskleiste | Funktion „Aufbau“ | ja |
+| `fenster-hell` | zwei Fenster am Rand angelegt, eigener Kompositor | Funktion „Kompositor“ | ja |
+| `kacheln-dunkel` | drei Fenster unter niri | Funktion „NIWOE mit niri“ | ja |
+| `suche-dunkel` | Suche „dat“ im Startmenü | Funktion „Startmenü“ | ja |
+| `vorschau-dunkel` | 3D-Modell in der Vorschau | Funktion „Vorschau“ | ja |
+| `passwoerter-dunkel` | Eintrag in der Beispieldatenbank | Funktion „Passwörter“ | ja |
+| `installer-dunkel` | erste Seite des Installers | Funktion „Installer“ | ja |
+| `einstellungen-dunkel` | Einstellungen → Schreibtisch | Funktion „Einstellungen“ | ja |
+| `modus-hell` | Dateimanager und Seitenleiste, hell | Abschnitt Hell/Dunkel | ja |
+| `modus-dunkel` | dieselbe Szene, dunkel | Abschnitt Hell/Dunkel | ja |
 
-Die drei Hub-Bilder sind vom 25.12.2026 (Version 0.21.0, Benutzer „Mara Beispiel“, 1920 × 1080).
+**Neu am 30.12.2026** (Version 0.30.0): die letzten 15 Bilder der Tabelle, Standbilder der Filmaufnahmen in 4K aus einer
+Wegwerf-VM, Benutzer „Mara Beispiel“, erfundene Daten. „Freigegeben“ in der Leiste kommt von der Aufnahme.
+Nicht mehr verwendet: `hub-dunkel-terminal`, `hub-hell`, `einstellungen-hell`, `terminal-dunkel`.
 
-Die letzten vier sind Standbilder der Filmaufnahmen vom 25.12.2026 (4K, Benutzer
-„Mara Beispiel“, erfundene Dateien). `store-dunkel`, `dateidialog-dunkel` und
-`snapshots-dunkel` stammen vom 22.12.2026 aus den 4K-Aufnahmen für den
+Älter: Die drei Hub-Bilder sind vom 25.12.2026 (Version 0.21.0, Benutzer „Mara Beispiel“, 1920 × 1080).
+
+`film-dunkel` ist ein Standbild der Filmaufnahmen vom 25.12.2026 (4K, Benutzer
+„Mara Beispiel“, erfundene Dateien). `dateidialog-dunkel`
+stammt vom 22.12.2026 aus den 4K-Aufnahmen für den
 Vorstellungsfilm (Wegwerf-VM, Benutzer „Mara Beispiel“, erfundene Dateien).
 
 Weitere Bilder ohne private Angaben:
