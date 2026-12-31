@@ -5,8 +5,8 @@ erfundene Daten. Im Repo liegt jedes Bild unter `assets/img/` als
 `<name>-800` und `<name>-1600` in AVIF, WebP und JPEG; erzeugt mit
 `tools/images.sh` aus den JPEG-Vorlagen (1600 × 900).
 
-**Stand 31.12.2026:** alle Bilder außer `boot`, `installer-dunkel` und
-`vorstellung-…` sind neu, aufgenommen in 4K bei 250 % mit Version 0.35.0 auf
+**Stand 31.12.2026:** alle Bilder außer `boot` und `installer-dunkel`
+sind neu, aufgenommen in 4K bei 250 % mit Version 0.35.0 auf
 Arch und den Korrekturen für 0.35.1 (Fensterzeichen und Farbfelder auf
 scharfen Bildschirmen).
 
@@ -35,7 +35,6 @@ scharfen Bildschirmen).
 | `bildschirmfoto-dunkel` | Bildschirmfoto-Werkzeug mit Bereich | Funktion „Bildschirmfoto“ |
 | `sperre-hell` | Sperrbildschirm | Funktion „Sperre“ |
 | `modus-hell`, `modus-dunkel` | Dateien und Seitenleiste, dieselbe Szene | Abschnitt Hell/Dunkel |
-| `vorstellung-de`, `vorstellung-en` | Vorschaubilder des Films auf YouTube | Abschnitt „Film“ |
 
 Weitere Bilder ohne private Angaben:
 

@@ -594,35 +594,6 @@ main:focus { outline: none; }
 	.feature--flip .feature__picture { order: 0; }
 }
 
-/* ---- Film --------------------------------------------------------------- */
-
-.film { display: block; max-width: 900px; margin: 0 auto; }
-.film .shot { display: block; }
-.film__play {
-	position: absolute;
-	right: 30px;
-	bottom: 30px;
-	display: grid;
-	place-items: center;
-	width: 68px;
-	height: 68px;
-	border-radius: 50%;
-	background: var(--accent);
-	color: var(--onaccent);
-	transition: transform .2s ease;
-}
-.film__play svg { fill: currentColor; }
-.film:hover .film__play { transform: scale(1.08); }
-.film__note { margin: 18px 0 0; text-align: center; font-size: 14px; color: var(--dim); }
-@media (max-width: 600px) {
-	.film__play { right: 14px; bottom: 14px; width: 34px; height: 34px; }
-	.film__play svg { width: 18px; height: 18px; }
-}
-@media (prefers-reduced-motion: reduce) {
-	.film__play { transition: none; }
-	.film:hover .film__play { transform: none; }
-}
-
 /* ---- Light and dark ----------------------------------------------------- */
 
 .modes {
