@@ -22,6 +22,8 @@ scharfen Bildschirmen).
 | `farbwelten` | dieselbe Szene in fünf Farbwelten, als Streifen zusammengesetzt | Funktion „Farbwelten“ |
 | `dateien-dunkel` | GNOME-Dateien mit Bildern | Funktion „Dateien“ |
 | `programme-dunkel` | Texteditor, Terminal, Taschenrechner | Funktion „Programme“ |
+| `mail-dunkel`, `kalender-dunkel`, `kontakte-dunkel` | Ausschnitte aus den Aufnahmen des Films (01.01.2027, 0.38.1) | Funktionen „Mail“, „Kalender“, „Kontakte“ |
+| `vorstellung-de`, `vorstellung-en` | Vorschaubilder des Films auf YouTube | Abschnitt „Film“, sobald `film` in `build.py` gesetzt ist |
 | `vorschau-dunkel` | 3D-Modell in der Vorschau | Funktion „Vorschau“ |
 | `passwoerter-dunkel` | Eintrag in der Beispieldatenbank | Funktion „Passwörter“ |
 | `musik-dunkel` | Album in Wiedergabe | Funktion „Musik“ |

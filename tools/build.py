@@ -91,6 +91,11 @@ DE = dict(
     hero=("hub-dunkel",
           "NIWOE im dunklen Modus: Leiste oben, die Suche mit Treffern aus Programmen und Store über dem Hintergrundbild"),
     hero2=("hub-kompakt-dunkel", "NIWOE im Aufbau Kompakt: schwebende Leiste unten mit Wetter, Programmen und Uhr, darüber das Startmenü mit Suche, Programmliste und angehefteten Programmen"),
+    # The address on YouTube; empty leaves button and section out.
+    film="", film_img="vorstellung-de", btn_film="Film ansehen",
+    film_eyebrow="Film", film_h="NIWOE in drei Minuten",
+    film_lead="Vom Einschalten bis zum Feierabend: Farbwelten, Kompositor, Mail, Kalender und die übrigen Programme. Aufgenommen im Januar 2027.",
+    film_alt="Film auf YouTube ansehen: Was, wenn alles passt?", film_note="Öffnet YouTube, 3 Minuten, mit Musik, ohne Sprache.",
     layouts=("Schwebend", "Kompakt"), layouts_label="Aufbau im Bild", slide_stop="Bildwechsel anhalten", slide_go="Bildwechsel fortsetzen",
     hero_cap="Zwei Aufbauten, ein System: drei Inseln oben oder eine Leiste unten. Alle Bilder stammen aus der Test-VM.",
     who_id="fuer-wen", who_eyebrow="Für wen", who_h="Für alle, die von Windows oder Mac kommen",
@@ -142,6 +147,18 @@ DE = dict(
          "Bewährtes, passend gemacht",
          "Terminal, Texteditor, Taschenrechner und Ressourcen gibt es schon in gut. NIWOE nimmt sie, statt sie nachzubauen, und gibt ihnen die eigenen Farben und Fensterknöpfe.",
          ["Terminal und Texteditor folgen der Farbwelt sofort", "Pflege und Updates kommen von den Projekten selbst", "Wenige Programme, jedes mit klarer Aufgabe"]),
+        ("mail-dunkel", "Mail: links die Ordner, in der Mitte der Posteingang, rechts eine gestaltete Nachricht mit Bild", "Mail",
+         "Das eigene Mailprogramm",
+         "Ordner, Liste und Nachricht nebeneinander. Gestaltete Mails sehen aus wie gedacht, Bilder aus dem Netz kommen erst auf Knopfdruck.",
+         ["Mehrere Konten über IMAP", "Antworten, Weiterleiten, Anhänge", "Kalender und Kontakte im selben Fenster"]),
+        ("kalender-dunkel", "Kalender in der Wochenansicht mit farbigen Terminen, links ein kleiner Monat und drei Kalender", "Kalender",
+         "Termine gleich neben der Mail",
+         "Tag, Woche, Monat oder Jahr. Termine lassen sich eintragen, ändern und wiederholen, jeder Kalender hat seine Farbe.",
+         ["Verbindet sich über CalDAV, zum Beispiel mit iCloud; Google geht noch nicht", "Mehrere Kalender übereinander", "Rechnet fremde Zeitzonen um"]),
+        ("kontakte-dunkel", "Kontakte: Liste mit Bildern, rechts ein Kontakt mit Adressen, Telefon, Geburtstag und Notiz", "Kontakte",
+         "Wer ist wer",
+         "Bild, Adressen, Telefon, Geburtstag und Notiz auf einen Blick. Vorerst nur zum Ansehen, geändert wird noch beim Anbieter.",
+         ["Verbindet sich über CardDAV, zum Beispiel mit iCloud", "Suche in allen Kontakten", "Ein Klick schreibt eine Mail"]),
         ("vorschau-dunkel", "Vorschau eines 3D-Modells, einer Vase, über dem Fenster „Dateien“", "Vorschau",
          "Eine Vorschau für alles",
          "Doppelklick, und die Datei ist da: Bilder, Texte, Markdown, PDF, Word- und Excel-Dateien und 3D-Modelle. Texte lassen sich gleich bearbeiten.",
@@ -272,7 +289,7 @@ DE = dict(
              "Läuft seit Dezember 2026 täglich auf einem echten Rechner, installiert mit dem eigenen Installer. Was dabei auffällt, wird laufend behoben"),
             ("Kompositor im Alltag",
              "Läuft seit dem 29.12.2026 auf echter Hardware. Es fehlen noch: Bildschirm spiegeln, Übersicht, Gesten und variable Bildrate"),
-            ("Eigenes E-Mail-Programm", "Schon dabei und im Alltag erprobt. Kalender und Kontakte fehlen noch"),
+            ("Mail, Kalender und Kontakte", "Schon dabei. Es fehlen noch: Einladungen, Erinnerungen und das Ändern von Kontakten"),
         ]),
         ("planned", "kreis", "Geplant", [
             "Weitere Sprachen neben Deutsch und Englisch",
@@ -307,6 +324,10 @@ EN = dict(
     note="A download will follow once NIWOE has held up in daily use for a few months.",
     hero=("hub-dunkel", "NIWOE in the Floating layout: islands at the top, search with results from apps and the store"),
     hero2=("hub-kompakt-dunkel", "NIWOE in the Compact layout: a floating bar at the bottom with weather, apps and clock, above it the start menu with search, the list of apps and pinned apps"),
+    film="", film_img="vorstellung-en", btn_film="Watch the film",
+    film_eyebrow="Film", film_h="NIWOE in three minutes",
+    film_lead="From power-on to the end of the day: colour worlds, compositor, mail, calendar and the other programs. Recorded in January 2027.",
+    film_alt="Watch the film on YouTube: What if it all fit together?", film_note="Opens YouTube, 3 minutes, music only, no speech. The interface in the film is German.",
     layouts=("Floating", "Compact"), layouts_label="Layout in the picture", slide_stop="Stop changing pictures", slide_go="Resume changing pictures",
     hero_cap="Two layouts, one system: three islands at the top or one bar at the bottom. All pictures are taken in the test VM.",
     who_id="who-its-for", who_eyebrow="Who it is for", who_h="For everyone coming from Windows or Mac",
@@ -358,6 +379,18 @@ EN = dict(
          "Proven, made to fit",
          "Good terminals, text editors, calculators and system monitors exist already. NIWOE uses them instead of rebuilding them, and gives them its own colours and window buttons.",
          ["Terminal and text editor follow the colour world at once", "Care and updates come from the projects themselves", "Few programs, each with a clear job"]),
+        ("mail-dunkel", "Mail: folders on the left, the inbox in the middle, a designed message with a picture on the right", "Mail",
+         "Our own mail program",
+         "Folders, list and message side by side. Designed mails look as intended, pictures from the web only load at the push of a button.",
+         ["Several accounts over IMAP", "Reply, forward, attachments", "Calendar and contacts in the same window"]),
+        ("kalender-dunkel", "Calendar in week view with coloured events, a small month and three calendars on the left", "Calendar",
+         "Events right next to your mail",
+         "Day, week, month or year. Add, change and repeat events; each calendar has its own colour.",
+         ["Connects over CalDAV, for example to iCloud; Google does not work yet", "Several calendars on top of each other", "Converts other time zones"]),
+        ("kontakte-dunkel", "Contacts: a list with pictures, on the right a contact with addresses, phone, birthday and note", "Contacts",
+         "Who is who",
+         "Picture, addresses, phone, birthday and note at a glance. View only for now, changes are still made at your provider.",
+         ["Connects over CardDAV, for example to iCloud", "Search all contacts", "One click writes a mail"]),
         ("vorschau-dunkel", "Preview of a 3D model, a vase, above the Files window", "Preview",
          "One preview for everything",
          "Double-click and the file is there: pictures, text, Markdown, PDF, Word and Excel files and 3D models. Text can be edited right away.",
@@ -485,7 +518,7 @@ EN = dict(
              "In daily use on a real computer since December 2026, set up with our own installer. Whatever turns up gets fixed along the way"),
             ("The compositor in daily use",
              "Running on real hardware since 29 December 2026. Still missing: mirroring a screen, an overview, gestures and variable refresh rate"),
-            ("Our own e-mail program", "Included and tried in daily use. Calendar and contacts are still missing"),
+            ("Mail, calendar and contacts", "Already included. Still missing: invitations, reminders and changing contacts"),
         ]),
         ("planned", "kreis", "Planned", [
             "More languages besides English and German",
@@ -606,13 +639,15 @@ def hero(t):
     sizes = "(min-width: 1200px) 1084px, calc(100vw - 60px)"
     choice = "".join(f'<button type="button" class="slide-choice" aria-pressed="{"false" if i else "true"}">{e(x)}</button>'
                      for i, x in enumerate(t["layouts"]))
+    watch = (f'<a class="button button--primary" href="{t["film"]}">{icon("weiter", 18)}{e(t["btn_film"])}</a>'
+             if t["film"] else "")
     return (f'<section class="hero" aria-labelledby="start"><div class="wrap">'
             f'<div class="hero__text">'
             f'<p class="status"><span class="status__dot" aria-hidden="true"></span>{e(t["status"])}</p>'
             f'<h1 id="start">{e(t["h1"]).replace("? ", "?<br>")}</h1>'
             f'<p class="hero__lead">{e(t["lead"])}</p>'
             f'<div class="hero__buttons">'
-            f'<a class="button button--primary" href="{GITHUB}">{icon("code", 18)}{e(t["btn_code"])}</a>'
+            f'{watch}<a class="button{"" if watch else " button--primary"}" href="{GITHUB}">{icon("code", 18)}{e(t["btn_code"])}</a>'
             f'<a class="button" href="#{t["ids"]["plan"]}">{icon("karte", 18)}{e(t["btn_plan"])}</a></div>'
             f'<p class="hero__note">{e(t["note"])}</p></div>'
             f'<figure class="hero__picture"><div class="hero__float"><div class="glass-frame">'
@@ -624,6 +659,18 @@ def hero(t):
             f'{icon("pause", 16, "icon-pause")}{icon("weiter", 16, "icon-go")}</button></div>'
             f'<figcaption class="hero__caption">{e(t["hero_cap"])}</figcaption></figure>'
             f'</div></section>')
+
+
+def film(t):
+    """A picture that links to the film: nothing is loaded from YouTube here."""
+    if not t["film"]:
+        return ""
+    return (f'<section id="film" class="section section--surface" aria-labelledby="film-h"><div class="wrap">'
+            f'{section_head(t["film_eyebrow"], t["film_h"], t["film_lead"], "film")}'
+            f'<a class="film glass-frame reveal" href="{t["film"]}">'
+            f'{picture(t["prefix"], t["film_img"], t["film_alt"], "(min-width: 960px) 880px, calc(100vw - 60px)")}'
+            f'<span class="film__play" aria-hidden="true">{icon("weiter", 34)}</span></a>'
+            f'<p class="film__note">{e(t["film_note"])}</p></div></section>')
 
 
 def who(t):
@@ -752,7 +799,7 @@ def page(t):
             f'<a class="skip-link" href="#{t["main_id"]}">{e(t["skip"])}</a>\n'
             f'{header(t)}\n'
             f'<main id="{t["main_id"]}" tabindex="-1">\n'
-            f'{hero(t)}\n{who(t)}\n{sequence(t)}\n{features(t)}\n{modes(t)}\n{tech(t)}\n{base(t)}\n{roadmap(t)}\n'
+            f'{hero(t)}\n{film(t)}\n{who(t)}\n{sequence(t)}\n{features(t)}\n{modes(t)}\n{tech(t)}\n{base(t)}\n{roadmap(t)}\n'
             f'</main>\n{footer(t)}\n</body>\n</html>\n')
 
 
