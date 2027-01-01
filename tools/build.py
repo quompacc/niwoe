@@ -92,7 +92,7 @@ DE = dict(
           "NIWOE im dunklen Modus: Leiste oben, die Suche mit Treffern aus Programmen und Store über dem Hintergrundbild"),
     hero2=("hub-kompakt-dunkel", "NIWOE im Aufbau Kompakt: schwebende Leiste unten mit Wetter, Programmen und Uhr, darüber das Startmenü mit Suche, Programmliste und angehefteten Programmen"),
     # The address on YouTube; empty leaves button and section out.
-    film="", film_img="vorstellung-de", btn_film="Film ansehen",
+    film="https://www.youtube.com/watch?v=Agn5TvQ4h8w", film_img="vorstellung-de", btn_film="Film ansehen",
     film_eyebrow="Film", film_h="NIWOE in drei Minuten",
     film_lead="Vom Einschalten bis zum Feierabend: Farbwelten, Kompositor, Mail, Kalender und die übrigen Programme. Aufgenommen im Januar 2027.",
     film_alt="Film auf YouTube ansehen: Was, wenn alles passt?", film_note="Öffnet YouTube, 3 Minuten, mit Musik, ohne Sprache.",
@@ -324,7 +324,7 @@ EN = dict(
     note="A download will follow once NIWOE has held up in daily use for a few months.",
     hero=("hub-dunkel", "NIWOE in the Floating layout: islands at the top, search with results from apps and the store"),
     hero2=("hub-kompakt-dunkel", "NIWOE in the Compact layout: a floating bar at the bottom with weather, apps and clock, above it the start menu with search, the list of apps and pinned apps"),
-    film="", film_img="vorstellung-en", btn_film="Watch the film",
+    film="https://www.youtube.com/watch?v=cHGDMHim2QE", film_img="vorstellung-en", btn_film="Watch the film",
     film_eyebrow="Film", film_h="NIWOE in three minutes",
     film_lead="From power-on to the end of the day: colour worlds, compositor, mail, calendar and the other programs. Recorded in January 2027.",
     film_alt="Watch the film on YouTube: What if it all fit together?", film_note="Opens YouTube, 3 minutes, music only, no speech. The interface in the film is German.",
